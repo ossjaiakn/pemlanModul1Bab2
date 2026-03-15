@@ -8,12 +8,7 @@ public class Student {
     private double englishGrade;
     private double scienceGrade;
     private double average;
-    
     private static int sumStudent = 0;
-
-    public static void jumlahObjek() {
-        System.out.println("Jumlah siswa adalah : " + sumStudent);
-    }
 
     public Student() {
         name = "";
@@ -81,6 +76,10 @@ public class Student {
         } else {
             return ("remidi");
         }
+    }
+
+    public static void jumlahObjek() {
+        System.out.println("Jumlah siswa adalah : " + sumStudent);
     }
 
     public void displayMessage(){
