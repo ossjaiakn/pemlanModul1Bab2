@@ -39,13 +39,10 @@ public class RasionalDemo {
     System.out.println("R2 : " + R2.Cast());
     System.out.println();
 
-    //R1.negasi();
-    //System.out.print("Unary - dari R1 : ");
-    //R1.cetak();
+    /*R1.negasi();
+    System.out.print("Unary - dari R1 : ");
+    R1.cetak();*/
     System.out.println();
-    //Ahmad Dzaikra Javier
-    //255150301111025
-    //TI-A
     R1.unaryPlus(R2);
     System.out.print("Nilai dari 'R1 += R2' : ");
     R1.cetak();
